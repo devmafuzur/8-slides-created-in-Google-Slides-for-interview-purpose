@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ServiceNow Interview Presentation</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#0072C6',secondary:'#00B388'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+body { font-family: 'Roboto', sans-serif; }
+.slide { 
+  min-height: 100vh; 
+  opacity: 0;
+  transform: translateX(100px);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.slide.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+.slide-content { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+
+.fade-in {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.fade-in-delay-1 {
+  animation: fadeInUp 0.8s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+.fade-in-delay-2 {
+  animation: fadeInUp 0.8s ease-out 0.4s forwards;
+  opacity: 0;
+}
+
+.fade-in-delay-3 {
+  animation: fadeInUp 0.8s ease-out 0.6s forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scale-hover {
+  transition: transform 0.3s ease;
+}
+
+.scale-hover:hover {
+  transform: scale(1.05);
+}
+
+.slide-up {
+  animation: slideUp 0.6s ease-out forwards;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bounce-in {
+  animation: bounceIn 0.8s ease-out forwards;
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+</style>
+</head>
+<body class="bg-white text-gray-900">
+<!-- Navigation -->
+<nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm border-b border-gray-200 z-50">
+<div class="slide-content">
+<div class="flex items-center justify-between py-4">
+<div class="flex items-center gap-8">
+<div class="text-2xl font-bold text-primary">ServiceNow Interview</div>
+<div class="hidden md:flex items-center gap-6">
+<button class="slide-nav text-gray-600 hover:text-primary transition-colors" data-slide="0">Introduction</button>
+<button class="slide-nav text-gray-600 hover:text-primary transition-colors" data-slide="1">Profile</button>
+<button class="slide-nav text-gray-600 hover:text-primary transition-colors" data-slide="2">Experience</button>
+<button class="slide-nav text-gray-600 hover:text-primary transition-colors" data-slide="3">Challenges</button>
+<button class="slide-nav text-gray-600 hover:text-primary transition-colors" data-slide="4">Outcomes</button>
+<button class="slide-nav text-gray-600 hover:text-primary transition-colors" data-slide="5">Vision</button>
+<button class="slide-nav text-gray-600 hover:text-primary transition-colors" data-slide="6">Strategy</button>
+<button class="slide-nav text-gray-600 hover:text-primary transition-colors" data-slide="7">Closing</button>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button id="prevBtn" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200 transition-colors">
+<i class="ri-arrow-left-line text-gray-600"></i>
+</button>
+<span id="slideCounter" class="text-sm text-gray-500">1 / 8</span>
+<button id="nextBtn" class="w-10 h-10 flex items-center justify-center rounded-full bg-primary text-white hover:bg-blue-700 transition-colors">
+<i class="ri-arrow-right-line"></i>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Slide 1: Title/Opening -->
+<section class="slide flex items-center justify-center" style="background-image: url('https://readdy.ai/api/search-image?query=Modern%20professional%20office%20environment%20with%20soft%20lighting%2C%20clean%20minimalist%20design%2C%20contemporary%20workspace%20with%20glass%20walls%20and%20natural%20light%2C%20business%20meeting%20room%20atmosphere%2C%20sophisticated%20corporate%20setting%20with%20blue%20and%20white%20color%20scheme&width=1920&height=1080&seq=hero1&orientation=landscape'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-white/80"></div>
+<div class="slide-content relative z-10">
+<div class="text-center">
+<h1 class="text-6xl font-bold text-gray-900 mb-6 fade-in">Interview Presentation</h1>
+<h2 class="text-3xl font-medium text-primary mb-8 fade-in-delay-1">Account Leadership & Public Sector Transformation</h2>
+<div class="w-24 h-1 bg-secondary mx-auto mb-8 fade-in-delay-2"></div>
+<p class="text-xl text-gray-600 max-w-2xl mx-auto fade-in-delay-3">Demonstrating expertise in CRM, AI, workflow automation, and data-driven strategy for ServiceNow Account Lead position</p>
+</div>
+</div>
+</section>
+<!-- Slide 2: Introduction Professional & Personal -->
+<section class="slide flex items-center justify-center bg-gray-50">
+<div class="slide-content">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8 fade-in">
+<div>
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Professional Snapshot</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4 fade-in-delay-1 scale-hover">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+<i class="ri-briefcase-line text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Account Lead: Public Sector Transformation</h3>
+<p class="text-gray-600">Leading digital transformation initiatives across government agencies</p>
+</div>
+</div>
+<div class="flex items-start gap-4 fade-in-delay-2 scale-hover">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+<i class="ri-settings-3-line text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Core Expertise</h3>
+<p class="text-gray-600">CRM, AI, workflow automation, data-driven strategy</p>
+</div>
+</div>
+<div class="flex items-start gap-4 fade-in-delay-3 scale-hover">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+<i class="ri-brain-line text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Key Achievements</h3>
+<p class="text-gray-600">Business cases, stakeholder engagement, measurable impact</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-8 fade-in-delay-1">
+<div>
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Personal Snapshot</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4 fade-in-delay-2 scale-hover">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-lg">
+<i class="ri-heart-line text-secondary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Passion</h3>
+<p class="text-gray-600">Technology-enabled citizen outcomes and public service innovation</p>
+</div>
+</div>
+<div class="flex items-start gap-4 fade-in-delay-3 scale-hover">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-lg">
+<i class="ri-compass-line text-secondary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Values</h3>
+<p class="text-gray-600">Collaborative leadership, continuous learning, sustainable impact</p>
+</div>
+</div>
+<div class="flex items-start gap-4 fade-in-delay-3 scale-hover">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-lg">
+<i class="ri-camera-line text-secondary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Interests</h3>
+<p class="text-gray-600">Photography, hiking, mentoring emerging tech professionals</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Slide 3: Great Deal Experience Overview -->
+<section class="slide flex items-center justify-center">
+<div class="slide-content">
+<div class="text-center mb-12">
+<h2 class="text-5xl font-bold text-gray-900 mb-4">DWP Digital Transformation Project</h2>
+<p class="text-xl text-gray-600">Leading a comprehensive digital transformation initiative</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="text-center fade-in scale-hover">
+<div class="w-20 h-20 flex items-center justify-center bg-primary/10 rounded-2xl mx-auto mb-6 bounce-in">
+<i class="ri-building-line text-primary text-3xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3">Client</h3>
+<p class="text-gray-600">Department for Work and Pensions</p>
+</div>
+<div class="text-center fade-in-delay-1 scale-hover">
+<div class="w-20 h-20 flex items-center justify-center bg-secondary/10 rounded-2xl mx-auto mb-6 bounce-in">
+<i class="ri-checkbox-multiple-line text-secondary text-3xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3">Scope</h3>
+<p class="text-gray-600">£15M multi-year transformation covering 50,000+ users</p>
+</div>
+<div class="text-center fade-in-delay-2 scale-hover">
+<div class="w-20 h-20 flex items-center justify-center bg-primary/10 rounded-2xl mx-auto mb-6 bounce-in">
+<i class="ri-user-star-line text-primary text-3xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3">Role</h3>
+<p class="text-gray-600">Account Lead - business case, stakeholder alignment, solution design</p>
+</div>
+<div class="text-center fade-in-delay-3 scale-hover">
+<div class="w-20 h-20 flex items-center justify-center bg-secondary/10 rounded-2xl mx-auto mb-6 bounce-in">
+<i class="ri-trophy-line text-secondary text-3xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3">Outcome</h3>
+<p class="text-gray-600">35% efficiency gain, £8M annual savings, improved citizen experience</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Slide 4: Deal Experience Challenges & Complexities -->
+<section class="slide flex items-center justify-center bg-gray-50">
+<div class="slide-content">
+<div class="text-center mb-12">
+<h2 class="text-5xl font-bold text-gray-900 mb-4">Key Challenges</h2>
+<p class="text-xl text-gray-600">Navigating complex transformation requirements</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+<div class="w-16 h-16 flex items-center justify-center bg-red-50 rounded-xl mb-6">
+<i class="ri-computer-line text-red-600 text-2xl"></i>
+</div>
+<h3 class="text-2xl font-semibold mb-4">Legacy System Constraints</h3>
+<p class="text-gray-600">30+ year-old mainframe systems with complex interdependencies requiring careful migration planning and risk mitigation strategies.</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+<div class="w-16 h-16 flex items-center justify-center bg-orange-50 rounded-xl mb-6">
+<i class="ri-team-line text-orange-600 text-2xl"></i>
+</div>
+<h3 class="text-2xl font-semibold mb-4">Multi-Stakeholder Alignment</h3>
+<p class="text-gray-600">Coordinating across 15+ government departments, unions, and external partners with competing priorities and timelines.</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+<div class="w-16 h-16 flex items-center justify-center bg-blue-50 rounded-xl mb-6">
+<i class="ri-database-2-line text-blue-600 text-2xl"></i>
+</div>
+<h3 class="text-2xl font-semibold mb-4">Data & AI Integration</h3>
+<p class="text-gray-600">Harmonizing disparate data sources while implementing AI-driven insights and maintaining data privacy compliance.</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+<div class="w-16 h-16 flex items-center justify-center bg-purple-50 rounded-xl mb-6">
+<i class="ri-shield-check-line text-purple-600 text-2xl"></i>
+</div>
+<h3 class="text-2xl font-semibold mb-4">Risk & Compliance Management</h3>
+<p class="text-gray-600">Ensuring GDPR compliance, security standards, and continuity of critical citizen services throughout transformation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Slide 5: Deal Experience Actions & Outcomes -->
+<section class="slide flex items-center justify-center">
+<div class="slide-content">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div>
+<h2 class="text-4xl font-bold text-gray-900 mb-8">Actions Taken</h2>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+<i class="ri-search-eye-line text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Stakeholder Immersion</h3>
+<p class="text-gray-600">Shadowed Work Coaches and key stakeholders to understand real-world workflows and pain points</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+<i class="ri-file-chart-line text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Business Case Development</h3>
+<p class="text-gray-600">Built comprehensive business cases with detailed ROI analysis and risk assessment frameworks</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+<i class="ri-road-map-line text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Phased Rollout Strategy</h3>
+<p class="text-gray-600">Designed strategic roadmap with pilot programs and incremental deployment to minimize disruption</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h2 class="text-4xl font-bold text-gray-900 mb-8">Key Outcomes</h2>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-lg">
+<i class="ri-checkbox-circle-line text-secondary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Contract Secured</h3>
+<p class="text-gray-600">Successfully secured £15M contract with full stakeholder alignment and executive approval</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-lg">
+<i class="ri-speed-up-line text-secondary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Process Optimization</h3>
+<p class="text-gray-600">Achieved 35% efficiency improvement in case processing and 40% reduction in manual tasks</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-lg">
+<i class="ri-lightbulb-line text-secondary text-xl"></i>
+</div>
+<div>
+<h3 class="font-semibold text-lg mb-2">Strategic Insights</h3>
+<p class="text-gray-600">Key learnings: stakeholder engagement is critical, risk mitigation drives success, data quality is foundational</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Slide 6: Point of View DWP & ServiceNow -->
+<section class="slide flex items-center justify-center bg-gray-50">
+<div class="slide-content">
+<div class="text-center mb-12">
+<h2 class="text-5xl font-bold text-gray-900 mb-4">Strategic Perspective</h2>
+<p class="text-xl text-gray-600">Understanding DWP challenges and ServiceNow opportunities</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 flex items-center justify-center bg-red-50 rounded-lg">
+<i class="ri-alert-line text-red-600 text-xl"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900">DWP Challenges</h3>
+</div>
+<div class="space-y-6">
+<div>
+<h4 class="font-semibold text-lg mb-2">Priorities</h4>
+<p class="text-gray-600">Modernisation, operational efficiency, risk-based IT investment, citizen-centric service delivery</p>
+</div>
+<div>
+<h4 class="font-semibold text-lg mb-2">Key Challenges</h4>
+<ul class="text-gray-600 space-y-2">
+<li class="flex items-start gap-2">
+<i class="ri-arrow-right-s-line text-gray-400 mt-1"></i>
+<span>Legacy systems spanning multiple decades</span>
+</li>
+<li class="flex items-start gap-2">
+<i class="ri-arrow-right-s-line text-gray-400 mt-1"></i>
+<span>Scale: 50M+ citizens, 100K+ staff</span>
+</li>
+<li class="flex items-start gap-2">
+<i class="ri-arrow-right-s-line text-gray-400 mt-1"></i>
+<span>Regulatory constraints and compliance</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-lg">
+<i class="ri-settings-3-line text-secondary text-xl"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900">ServiceNow Solutions</h3>
+</div>
+<div class="space-y-6">
+<div>
+<h4 class="font-semibold text-lg mb-2">Core Opportunities</h4>
+<ul class="text-gray-600 space-y-2">
+<li class="flex items-start gap-2">
+<i class="ri-arrow-right-s-line text-secondary mt-1"></i>
+<span>Workflow automation & operational transformation</span>
+</li>
+<li class="flex items-start gap-2">
+<i class="ri-arrow-right-s-line text-secondary mt-1"></i>
+<span>Real-time data & predictive analytics</span>
+</li>
+<li class="flex items-start gap-2">
+<i class="ri-arrow-right-s-line text-secondary mt-1"></i>
+<span>Citizen-focused self-service portals</span>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold text-lg mb-2">Value Proposition</h4>
+<p class="text-gray-600">Enable digital-first citizen services while reducing operational risk and improving staff productivity</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Slide 7: Forward-Looking Vision -->
+<section class="slide flex items-center justify-center">
+<div class="slide-content">
+<div class="text-center mb-16">
+<h2 class="text-5xl font-bold text-gray-900 mb-4">Forward-Looking Vision</h2>
+<p class="text-xl text-gray-600">My approach as ServiceNow Account Lead</p>
+</div>
+<div class="relative">
+<div class="flex items-center justify-center gap-16 mb-16">
+<div class="text-center">
+<div class="w-24 h-24 flex items-center justify-center bg-primary/10 rounded-2xl mx-auto mb-6">
+<i class="ri-building-line text-primary text-4xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3">DWP Operations</h3>
+<p class="text-gray-600 max-w-xs">Current state challenges and transformation needs</p>
+</div>
+<div class="flex items-center">
+<i class="ri-arrow-right-line text-4xl text-gray-400"></i>
+</div>
+<div class="text-center">
+<div class="w-24 h-24 flex items-center justify-center bg-secondary/10 rounded-2xl mx-auto mb-6">
+<i class="ri-flow-chart text-secondary text-4xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3">ServiceNow Platform</h3>
+<p class="text-gray-600 max-w-xs">Workflow automation and digital transformation</p>
+</div>
+<div class="flex items-center">
+<i class="ri-arrow-right-line text-4xl text-gray-400"></i>
+</div>
+<div class="text-center">
+<div class="w-24 h-24 flex items-center justify-center bg-primary/10 rounded-2xl mx-auto mb-6">
+<i class="ri-group-line text-primary text-4xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3">Citizen Outcomes</h3>
+<p class="text-gray-600 max-w-xs">Improved services and user experience</p>
+</div>
+</div>
+<div class="bg-gray-50 p-8 rounded-2xl">
+<h3 class="text-2xl font-bold text-gray-900 mb-6">Strategic Approach</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div>
+<h4 class="font-semibold text-lg mb-3">Bridge Capabilities</h4>
+<p class="text-gray-600">Connect ServiceNow's technical capabilities with DWP's mission-critical requirements and citizen service goals</p>
+</div>
+<div>
+<h4 class="font-semibold text-lg mb-3">Build Partnerships</h4>
+<p class="text-gray-600">Foster collaboration across IT and policy teams, creating cross-functional alignment for sustainable transformation</p>
+</div>
+<div>
+<h4 class="font-semibold text-lg mb-3">Drive Impact</h4>
+<p class="text-gray-600">Deliver measurable outcomes: operational efficiency, risk reduction, and enhanced citizen experience</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Slide 8: Closing/Thank You -->
+<section class="slide flex items-center justify-center bg-gradient-to-br from-primary/5 to-secondary/5">
+<div class="slide-content text-center">
+<div class="max-w-3xl mx-auto">
+<h2 class="text-6xl font-bold text-gray-900 mb-8">Thank You</h2>
+<p class="text-2xl text-gray-600 mb-12">I look forward to discussing how I can contribute to ServiceNow's continued success in the public sector</p>
+<div class="w-32 h-1 bg-primary mx-auto mb-12"></div>
+<div class="flex items-center justify-center gap-8">
+<div class="text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-white rounded-full shadow-sm mx-auto mb-3">
+<i class="ri-question-answer-line text-primary text-2xl"></i>
+</div>
+<p class="text-gray-600">Questions & Discussion</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-white rounded-full shadow-sm mx-auto mb-3">
+<i class="ri-handshake-line text-secondary text-2xl"></i>
+</div>
+<p class="text-gray-600">Next Steps</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<script id="slideNavigation">
+document.addEventListener('DOMContentLoaded', function() {
+const slides = document.querySelectorAll('.slide');
+const slideNavs = document.querySelectorAll('.slide-nav');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const slideCounter = document.getElementById('slideCounter');
+let currentSlide = 0;
+function showSlide(index) {
+slides.forEach((slide, i) => {
+if (i === index) {
+slide.style.display = 'flex';
+setTimeout(() => {
+slide.classList.add('active');
+}, 50);
+} else {
+slide.classList.remove('active');
+setTimeout(() => {
+slide.style.display = 'none';
+}, 600);
+}
+});
+slideNavs.forEach((nav, i) => {
+nav.classList.toggle('text-primary', i === index);
+nav.classList.toggle('text-gray-600', i !== index);
+});
+slideCounter.textContent = `${index + 1} / ${slides.length}`;
+currentSlide = index;
+prevBtn.disabled = index === 0;
+nextBtn.disabled = index === slides.length - 1;
+prevBtn.classList.toggle('opacity-50', index === 0);
+nextBtn.classList.toggle('opacity-50', index === slides.length - 1);
+}
+slideNavs.forEach((nav, index) => {
+nav.addEventListener('click', () => showSlide(index));
+});
+prevBtn.addEventListener('click', () => {
+if (currentSlide > 0) showSlide(currentSlide - 1);
+});
+nextBtn.addEventListener('click', () => {
+if (currentSlide < slides.length - 1) showSlide(currentSlide + 1);
+});
+document.addEventListener('keydown', (e) => {
+if (e.key === 'ArrowLeft' && currentSlide > 0) {
+showSlide(currentSlide - 1);
+} else if (e.key === 'ArrowRight' && currentSlide < slides.length - 1) {
+showSlide(currentSlide + 1);
+}
+});
+showSlide(0);
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'PepI2EiwoYaKPM1Vv9Kkug';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
