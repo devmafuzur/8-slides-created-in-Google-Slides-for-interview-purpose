@@ -1,0 +1,1 @@
+# 8-slides-created-in-Google-Slides-for-interview-purpose
